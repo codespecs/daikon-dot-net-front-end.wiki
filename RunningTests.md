@@ -3,7 +3,7 @@
 Each test in the test suite runs Celeriac on a source program and compares the generated output to a known correct result. Tests exist for specific features (e.g. the MultipleExits test) as well as for general programs (e.g. the GeoPoint test).
 
 # Setting up Daikon #
-Executing the tests requires installation of Daikon (http://plse.cs.washington.edu/daikon/download/). Follow the installation instructions for Daikon, including setting the ` DAIKONDIR ` environment variable.
+Executing the tests requires installation of [Daikon](http://plse.cs.washington.edu/daikon/download/). Follow the installation instructions for Daikon, including setting the ` DAIKONDIR ` environment variable.
 
 If using the Windows Java executable, add the following line to your ` .bashrc ` file translate the Java classpath to the Window's format:
 
