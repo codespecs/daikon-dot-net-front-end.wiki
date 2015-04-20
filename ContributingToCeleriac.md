@@ -9,7 +9,7 @@ Celeriac is developed and maintained by the [Programming Languages and Software 
   * Feedback about supporting other languages targeting the CLR (e.g., IronPython)
   * Patches and features (if you'd like suggestions on what to work on, please contact us).
 
-These can be submitted to the project coordinators [Kellen Donohue](mailto:kellend@cs.washington.edu) and [Todd Schiller](mailto:tws@cs.washington.edu), or via the [Google User Group](http://groups.google.com/group/celeriac-discuss).
+These can be submitted to the project coordinators [Kellen Donohue](mailto:kellend@cs.washington.edu) and [Todd Schiller](mailto:todd.schiller@gmail.com), or via the [Google User Group](http://groups.google.com/group/celeriac-discuss).
 
 # Building and Running #
 
