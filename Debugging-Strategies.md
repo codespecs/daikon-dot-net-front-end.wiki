@@ -2,7 +2,7 @@
 
 It's almost universally useful to isolate the bug to the smallest possible case. Try to determine which classes or methods in the subject program are at issue, and create a program containing only them. This will eliminate other potential bugs, improve iteration speed, and allow you to create a test case to verify the correctness of the fix.
 
-  1. First make sure the bug reporter has followed the steps found on the [Reporting A Bug](ReportingABug) page, referring them to that page if necessary.
+  1. First make sure the bug reporter has followed the steps found on the [[Reporting a Bug|Reporting a Bug]] page, referring them to that page if necessary.
   1. Second, determine if the bug occurs during rewriting or program execution. You can tell this by adding ` --save-program ` as a command line argument. If the program cannot be successfully rewritten the bug is a rewriting bug, otherwise it's a bug that occurs during execution.
     * Rewriting bugs will give you an exception trace, see if any information in the exception is useful for debugging. It's helpful to look at the ` InnerException ` property from within Visual Studio's debugger. Bugs of this type probably will be fixed in the ` ILRewriter.cs ` file.
     * For bugs that occur during execution try first verifying the rewritten program. This can be accomplished from the Visual Studio Command Line tools window. Type ` peverify [executable-name] ` If there are any errors they may reveal what the problem is. Bugs of this type will probably be fixed in the ` ILRewriter.cs ` file.
