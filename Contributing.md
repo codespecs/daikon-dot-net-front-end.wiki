@@ -39,4 +39,4 @@ Code Analysis should give no warnings with the Microsoft Basic and Extended Corr
 
 ## Test Suite ##
 
-Before committing, ensure that you run and pass the [test suite](RunningTests)
+Before committing, ensure that you run and pass the [test suite](Running Tests)
