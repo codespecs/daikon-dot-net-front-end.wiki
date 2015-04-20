@@ -150,15 +150,15 @@ Instead of printing the string representation of an `enum`'s value, the underlyi
 
 **--is-enum-flags**
 
-When this flag is provided, Celeriac will mark variables that have an `enum` type. The [CSharpEnhancedDaikon enhanced version of Daikon] uses this information to suppress obvious facts about enumerations (e.g., nullness).
+When this flag is provided, Celeriac will mark variables that have an `enum` type. Daikon uses this information to suppress obvious facts about enumerations (e.g., nullness).
 
 **--is-readonly-flags**
 
-When this flag is provided, Celeriac will mark variables that are read-only. The [CSharpEnhancedDaikon enhanced version of Daikon] uses this information to suppress invariants stating that variable has not changed. Note: fields that that marked as `readonly` in a program may not be readonly for the purposes of Daikon. For reference types, all parent expressions must be read-only. For value types, the type must be immutable, and all parent expressions must be read-only.
+When this flag is provided, Celeriac will mark variables that are read-only. Daikon uses this information to suppress invariants stating that variable has not changed. Note: fields that that marked as `readonly` in a program may not be readonly for the purposes of Daikon. For reference types, all parent expressions must be read-only. For value types, the type must be immutable, and all parent expressions must be read-only.
 
 **--is-property-flags**
 
-When this flag is provided, Celeriac will mark properties with the flag `is_property`. The C# Code Contract format in the [CSharpEnhancedDaikon enhanced version of Daikon] uses this information to correctly format expressions involving properties.
+When this flag is provided, Celeriac will mark properties with the flag `is_property`. The C# Code Contract format in the Daikon uses this information to correctly format expressions involving properties.
 Use of this flag requires still that the properties be specified in a purity file found with the --purity-file argument. 
 
 **--simple-names**
