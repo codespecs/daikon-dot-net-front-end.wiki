@@ -4,13 +4,11 @@ A great way to produce a trace is to run Celeriac in conjunction with a unit tes
 
 The general approach is to create an instrumented copy of the assembly under test by running Celeriac with the ` --save-program ` flag. To run the assembly that isn't part of the test suite (i.e. your program or library), you will then either replace the original assembly with the instrumented copy, or modify the test suite setup to use the instrumented assembly. The test suite can then be run as usual, and the Celeriac output files will be generated as they normally would during offline tracing.
 
+# From the Command Line or External Testing GUI
 
+Suppose that the assembly under test is `Bank.dll`, and the test suite is `BankTest.dll `. To run the test suite:
 
-# From the Command Line or External Testing GUI #
-
-Suppose that the assembly under test is ` Bank.dll `, and the test suite is ` BankTest.dll `. To run the test suite:
-
-  1. Create an instrumented copy of the assembly under test (see the [Getting Started](GettingStarted#Offline_Tracing) guide).
+  1. Create an instrumented copy of the assembly under test (see the [Getting Started](Getting Started#Offline_Tracing) guide).
   1. Replace the original assembly under test with the instrumented assembly
   1. Run the test suite as normal. For example, when using MSTest:
 ```
