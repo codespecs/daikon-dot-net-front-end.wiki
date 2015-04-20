@@ -1,5 +1,3 @@
-# Getting Started 
-
 The Celeriac tool produces program traces for .NET programs for use with the [Daikon dynamic invariant detector](https://code.google.com/p/daikon/). Daikon uses machine learning to infer likely program invariants and properties. The types of properties inferred by Daikon include “.field > abs(y)”; “y = 2*x+3”; “array a is sorted”; “for all list objects lst, lst.next.prev = lst”; “for all treenode objects n, n.left.value < n.right.value”; “p != null ⇒ p.content in myArray”; and many more.
 
 Celeriac currently supports the C#, F#, and Visual Basic .NET languages.
