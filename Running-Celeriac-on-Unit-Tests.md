@@ -8,7 +8,7 @@ The general approach is to create an instrumented copy of the assembly under tes
 
 Suppose that the assembly under test is `Bank.dll`, and the test suite is `BankTest.dll `. To run the test suite:
 
-  1. Create an instrumented copy of the assembly under test (see the [Getting Started](Getting Started#Offline_Tracing) guide).
+  1. Create an instrumented copy of the assembly under test (see the [[Getting Started|Home]] guide).
   1. Replace the original assembly under test with the instrumented assembly
   1. Run the test suite as normal. For example, when using MSTest:
 ```
@@ -36,7 +36,7 @@ For example, when running Celeriac with the [QuickGraph library](https://quickgr
 
 Suppose that the assembly under test is ` Bank `, and that the test suite is ` BankTest `.
 
-  1. Create an instrumented copy of the assembly under test (see the [Getting Started](GettingStarted#Offline_Tracing) guide).
+  1. Create an instrumented copy of the assembly under test (see the [[Getting Started|Home]] guide).
   1. In Visual Studio, navigate in the Solution Explorer to the BankTest project and expand the ` References ` folder
   1. Delete the reference to the original project (e.g. ` Bank `)
   1. Add a new reference to the instrumented assembly. This is accomplished by right clicking on the ` References ` folder, clicking ` Add Reference `, clicking the ` Browse ` tab, and then navigating to find the program saved previously (` InstrumentedProgram.exe `, by default).
