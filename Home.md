@@ -8,7 +8,7 @@ Snapshot binaries are available from [AppVeyor](https://ci.appveyor.com/project/
 
 To build Celeriac from source, check out the source and build the Celeriac solution using Visual Studio. The repository includes DLL's for all referenced dependencies.
 
-*To build/run Celeriac on Mono, refer to the [[Mono|Mono]] wiki page.*
+*To build/run Celeriac on Mono, refer to the [[Mono Support|Mono Support]] wiki page.*
 
 # Setup
 
@@ -41,7 +41,7 @@ To produce a trace for an executable, run the program using the Celeriac Launche
 
     CeleriacLauncher.exe celeriacArg1 celeriacArg2 MyProgram.exe arg1 arg3 arg3
 
-A full listing of command line options is located on the [[Command Line Options|CommandLineOptions]] wiki page.
+A full listing of command line options is located on the [[Command Line Options|Command Line Options]] wiki page.
 
 ## Offline Tracing
 
@@ -49,7 +49,7 @@ To instrument an assembly to produce a trace when it is run, use Celeriac's `--s
 
     CeleriacLauncher.exe --save-program=InstrumentedClassLibrary.dll ClassLibrary.dll
 
-A full listing of command line options is located on the [[Command Line Options|CommandLineOptions]] wiki page.
+A full listing of command line options is located on the [[Command Line Options|Command Line Options]] wiki page.
 
 This command will create an instrumented copy of the `ClassLibrary.dll` named `InstrumentedClassLibrary.dll`. If you are instrumented a class library, you will need to replace the original assembly with the instrumented assembly so that it is used by the executable. For example:
 
@@ -102,7 +102,7 @@ where the optional blacklist file contains method name prefixes that likely indi
 
 The output additionally includes unary static methods that act on the same type as the method’s declaring type (for example, the `string.IsNullOrEmpty` method).
 
-See the [[Command Line Options|CommandLineOptions]] wiki page for a complete list of options.
+See the [[Command Line Options|Command Line Options]] wiki page for a complete list of options.
 
 ## Tracing Pure Methods
 
@@ -114,7 +114,7 @@ To have Celeriac output trace information for the pure methods, use the `--purit
 
 By default, Celeriac will instrument every method in the assembly and provide information about every field. In some cases, this poses two problems: (1) the instrumented program runs prohibitively slowly, and (2) the generated invariants are uninteresting.
 
-Celeriac provides many command line options for controlling which information it tracks; descriptions of these options are listed on the CommandLineOptions wiki page. This section describes some common usage to get you started.
+Celeriac provides many command line options for controlling which information it tracks; descriptions of these options are listed on the [[Command Line Options|Command Line Options]] wiki page. This section describes some common usage to get you started.
 
 ### Good Things to Ignore ###
 
@@ -140,7 +140,7 @@ will produce a comparability file `assembly.dll.cmp`. Celeriac uses the comparab
 
     CeleriacLauncher.exe --comparability=assembly.dll.cmp <assembly.dll> 
 
-The [[Command Line Options|CommandLineOptions]] page provides additional information about comparability analysis options: 
+The [[Command Line Options|Command Line Options]] page provides additional information about comparability analysis options: 
 
 * `--comparability=filename`: augment declarations with comparability information from the specified file. If no file is specified, runs the comparability analysis
 * `--generate-comparability --generate-comparability`: runs the comparability analysis, saving the results for later use
