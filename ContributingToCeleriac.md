@@ -13,7 +13,7 @@ These can be submitted to the project coordinators [Kellen Donohue](mailto:kelle
 
 # Building and Running #
 
-The project can be built from Microsoft Visual Studio 2010 or 2012. Open the Celeriac.sln file to get started. The project can then be built as normal. Execute the StartUp project by pressing F5. This will start running Celeriac on a simple HelloWorld program.
+The project can be built from Microsoft Visual Studio 2010 or 2012 using the Celeriac solution. 
 
 # Code Guidelines #
 
@@ -21,9 +21,9 @@ In general, follow the [MSDN C# guidelines](http://msdn.microsoft.com/en-us/libr
 
 ## Issue Tracking and Version Control ##
 
-The Celeriac project uses Mercurial for version control; we encourage new contributors to clone the project and submit a pull request. You may also request to be granted commit access.
+The Celeriac project uses GitHub for version control; we encourage new contributors to clone the project and submit a pull request. You may also request to be granted commit access.
 
-All tasks should be tracked using the issue tracker located at http://code.google.com/p/daikon-dot-net-front-end/issues/. TODOs written in source code should include the associated issue number, preferably in the form "` TODO(#XX): explanation of what is wrong / needs to be done `", where ` XX ` is the issue tracker number. This single format makes it easy to search for the relevant code for a particular bug number.
+All tasks should be tracked using the [issue tracker](https://github.com/melonhead901/daikon-dot-net-front-end/issues). TODOs written in source code should include the associated issue number, preferably in the form "` TODO(#XX): explanation of what is wrong / needs to be done `", where ` XX ` is the issue tracker number. This single format makes it easy to search for the relevant code for a particular bug number.
 
 When possible, commit messages should include the relevant issue #, similarly, when an issue is marked as fixed the comment should include the corresponding revision #.
 
