@@ -17,9 +17,13 @@ The following setup ensures that Celeriac can properly instrument your run your 
 1. Set the `CELERIAC_HOME` environment variable to the directory containing `Celeriac.dll`. 
 2. Add `Celeriac.dll` to the Global Assembly Cache. In administrator mode, enter the following command:
 
+     ```
      gacutil /i %CELERIAC_HOME%\Celeriac.dll
+     ```
 
-As an alternative to adding Celeriac to the Global Assembly Cache (GAC), you can copy the Celeriac DLLs to the directory of the assembly you are instrumenting. _NOTE: currently, if the assembly you are instrumenting refers other assemblies that aren't in the GAC, you must copy the files the directory containing the assemblies (Issue #101)._ 
+As an alternative to adding Celeriac to the Global Assembly Cache (GAC), you can copy the Celeriac DLLs to the directory of the assembly you are instrumenting. 
+
+_NOTE: currently, if the assembly you are instrumenting refers other assemblies that aren't in the GAC, you must copy the files the directory containing the assemblies. (Resolved in [Issue #101](https://github.com/melonhead901/daikon-dot-net-front-end/issues/101)?)_ 
 
 # Generating a Trace with Celeriac
 
@@ -117,7 +121,7 @@ Celeriac provides many command line options for controlling which information it
 Here are some things we've learned to exclude from analysis. In the future, we hope to provide heuristics to handle these automatically:
 
 * Auto-generated Parsers: the comparability analysis, trace generation, and Daikon runs very slowly on them due to their structure. If they're auto-generated, there's generally no need to generate invariants for them anyway.
-* Static system variables: unless you know your program uses them in a meaningful way, your best bet is to ignore them using the `--omit-var=` option (see below). (Fixing Issue #99 should eliminate the need to do this.)
+* Static system variables: unless you know your program uses them in a meaningful way, your best bet is to ignore them using the `--omit-var=` option (see below). (Fixing [Issue #99](https://github.com/melonhead901/daikon-dot-net-front-end/issues/99) should eliminate the need to do this.)
 * Methods for common system types: unless you know your program uses a specific fact (e.g., the `Trim` method of `string`), don't include the method in the purity file, as it will be calculated for every use of the type.
 
 ### Ignoring Comparisons of Unrelated Variables 
