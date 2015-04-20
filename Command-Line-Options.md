@@ -142,7 +142,7 @@ This section describes command-line options for controlling metadata that is out
 
 **--comparability=_filename_**
 
-When specified, Celeriac will write (if no filename is provided) or use a comparability file to determine variable comparability during declaration printing. This provides more information in the trace files, which Daikon uses when determining invariants. Specifically, it will limit output invariants to those containing expressions that were actually used together. This helps reduce the number of false invariants Daikon guesses. The [CommandLineOptions#--generate-comparability `--generate-comparability`] flag can be used to generate a comparability file.
+When specified, Celeriac will write (if no filename is provided) or use a comparability file to determine variable comparability during declaration printing. This provides more information in the trace files, which Daikon uses when determining invariants. Specifically, it will limit output invariants to those containing expressions that were actually used together. This helps reduce the number of false invariants Daikon guesses. The `--generate-comparability` flag can be used to generate a comparability file.
 
 **--enum-underlying-values**
 
@@ -219,5 +219,5 @@ Must be used with the emit-nullary-info option. Celeriac loads the file at file 
 
 **--generate-comparability**
 
-When specified Celeriac, will run in offline mode and output a file containing comparability information, which can then be used with the [CommandLineOptions#--comparability=_filename comparability flag].
+When specified Celeriac, will run in offline mode and output a file containing comparability information, which can then be used with the comparability flag].
    
